@@ -1,0 +1,20 @@
+# requirements.txt
+# Network Traffic Analysis Lab — Tobi Bolaji (@hijay166)
+# Install with: pip install -r requirements.txt
+
+# Core packet analysis
+scapy==2.5.0
+
+# HTTP requests (VirusTotal API, URL checks)
+requests==2.31.0
+
+# Entropy and stats (built into Python stdlib — listed for clarity)
+# math      ← built-in
+# statistics ← built-in
+# collections ← built-in
+
+# Optional: faster PCAOP reading
+pyshark==0.6.0
+
+# Optional: rich terminal output
+rich==13.7.0
